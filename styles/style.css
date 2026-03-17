@@ -1,0 +1,17 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 10px;
+  width: 300px;
+}
+#status {
+  margin: 10px 0;
+  font-weight: bold;
+  color: darkred;
+}
+button {
+  padding: 8px 12px;
+  background-color: crimson;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
